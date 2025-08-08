@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+header{
+    background-color: black;
+    padding-top: 20px;
+}
+a{
+    text-decoration: none;
+}
+.container{
+        margin-right: auto;
+            margin-left: auto;
+            width: 1280px;
+}
+.bir{
+    display: flex;
+    color: white;
+    justify-content: space-between;
+}
+ul{
+    list-style: none;
+    display: flex;
+        gap: 10px;
+    justify-items: center;
+}
+#hero{
+    padding-top: 80px;
+    padding-bottom: 236px;
+    background-image: url(./images/1.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+.ikki{
+    color: white;
+    padding-top: 80px;
+    padding-left: 320px;
+
+}
+.hero-tyt{
+    font-size: 110px;
+    padding-bottom: 48px;
+
+}
+.hero-desc{
+    font-size: 18px;
+
+    padding-bottom: 40px;
+}
+.btn{
+    width: 180px;
+    height: 52px;
+    background-color: rgba(245, 117, 32, 1);
+    font-size: 18px;
+    border-radius: 10px;
+}
+.hero2{
+    height: 204px;
+    justify-content: center;
+}
+.brend{
+    align-items: center;
+    display: flex;
+    gap: 20px;
+}
+.navbar{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding-left: 320px;
+}
+#hero3 h3{
+    font-size: 56px;
+    padding-left: 2600px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+.navbar div p{
+    padding-bottom: 16px;
+}
+.menus{
+    display: flex;
+}
